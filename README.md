@@ -8,4 +8,4 @@
 a.k.a. 叶绫音 or 老叶
 
 - zh-CN/en-US
-- PDeveloper/Dreamer/Bug Maker
+- Developer/Dreamer/Bug Maker
