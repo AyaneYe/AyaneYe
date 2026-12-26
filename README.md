@@ -9,7 +9,6 @@ a.k.a. 叶绚音 or 老叶
 
 - zh-CN/en-US
 - Programmer/Developer/Dreamer/Bug Maker
-- Unlucky Gamer
 
 ## Maybe Already learned to use
 ![C](https://img.shields.io/badge/-C-FAF0E6?style=flat-square&logo=C&logoColor=FFF)
